@@ -24,57 +24,57 @@ end)
 ```
 
 # Hooks
-### GameInit:
+### GameInit
 - Runs after the gametype is initalized.
 - No arguments are passed.
 
-### PlayerInit:
+### PlayerInit
 - Runs after the player has been initalized.
 - Arguments: ```player (player_t)```
 
-### GameLoad:
+### GameLoad
 - Runs after the gametype spawns objects.
 - No arguments are passed.
 
-### GameStart:
+### GameStart
 - Runs when pre-game ends.
 - No arguments are passed.
 
-### EscapeStart:
+### EscapeStart
 - Runs when escape sequences start.
 - ```return true```: Stops the code from running.
 - Arguments: ```starter (player_t)```
 
-### PlayerExit:
+### PlayerExit
 - Runs when player runs to a exit.
 - ```return true```: Stops the code from running.
 - Arguments: ```exiter (player_t)```
 
-### TimeUp:
+### TimeUp
 - Runs when time runs out.
 - No arguments are passed.
 
-### GameOver:
+### GameOver
 - Runs when the game ends.
 - ```return true```: Stops the game from ending.
 - No arguments are passed.
 
-### PlayerDamage:
+### PlayerDamage
 - Runs after a player hits another via FangsHeist.damagePlayers
 - Arguments: ```hitter (player_t), damaged (player_t)```
 
-### PlayerHit:
+### PlayerHit
 - Runs before the hit code in Player/Scripts/PVP.
 - ```return true```: Stops the code from running.
 - Arguments: ```hitter (player_t), damaged == (player_t), speed == (bool/fixed_t)```
 - NOTE: ```speed``` is false if the player wasn't hurt. Otherwise, it returns a fixed value.
 
-### Round2:
+### Round2
 - Runs when the player heads to the teleporter for the second part of Final Demo stages.
 - ```return true```: Stops the code from running.
 - Arguments: player (player_t)
 
-### Music:
+### Music
 - Returns the appropriate music that should be playing.
 - return string: Overrides the music that's supposed to be playing with the returned string.
 - Arguments: ```song == string_t```
